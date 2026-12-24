@@ -1,0 +1,44 @@
+[
+    {
+        "id": 1,
+        "complaint": "Motor wiring is damaged",
+        "category": "Electrical",
+        "priority": "High",
+        "method": "llm"
+    },
+    {
+        "id": 2,
+        "complaint": "Conveyor belt is making noise",
+        "category": "Mechanical",
+        "priority": "Medium",
+        "method": "llm"
+    },
+    {
+        "id": 3,
+        "complaint": "Temperature sensor is not responding",
+        "category": "Sensor",
+        "priority": "High",
+        "method": "llm"
+    },
+    {
+        "id": 4,
+        "complaint": "Machine has stopped due to overheating",
+        "category": "Electrical",
+        "priority": "High",
+        "method": "llm"
+    },
+    {
+        "id": 5,
+        "complaint": "Something is wrong with the machine",
+        "category": "Unknown",
+        "priority": "Medium",
+        "method": "llm"
+    },
+    {
+        "id": 6,
+        "complaint": "There is a minor vibration in the roller",
+        "category": "Mechanical",
+        "priority": "Low",
+        "method": "llm"
+    }
+]

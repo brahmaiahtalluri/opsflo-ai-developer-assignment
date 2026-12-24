@@ -1,0 +1,6 @@
+Motor wiring is damaged
+Conveyor belt is making noise
+Temperature sensor is not responding
+Machine has stopped due to overheating
+Something is wrong with the machine
+There is a minor vibration in the roller
