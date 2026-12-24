@@ -1,0 +1,6 @@
+Calculate 5 hours of downtime at 2000 rupees per hour
+Estimate repair cost with 5000 parts and 3000 labour
+Summarize this report: Line 2 was inspected. The pump seal had a leak. The team stopped the pump. Replace the seal tomorrow.
+Calculate downtime cost for -3 hours at 1000 per hour
+Calculate my downtime cost for 4 hours
+Who invented the telephone?

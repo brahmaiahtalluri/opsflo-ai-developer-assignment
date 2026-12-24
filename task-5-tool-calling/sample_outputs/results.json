@@ -1,0 +1,82 @@
+[
+    {
+        "user_query": "Calculate 5 hours of downtime at 2000 rupees per hour",
+        "model_decision": [
+            "calculate_downtime"
+        ],
+        "tool_executions": [
+            {
+                "arguments": "{\"cost_per_hour\":2000,\"hours\":5}",
+                "tool_name": "calculate_downtime",
+                "status": "success",
+                "result": {
+                    "total_cost": 10000.0
+                }
+            }
+        ],
+        "final_response": "The total cost for 5 hours of downtime at \u20b92,000 per hour is **\u20b910,000**."
+    },
+    {
+        "user_query": "Estimate repair cost with 5000 parts and 3000 labour",
+        "model_decision": [
+            "estimate_repair_cost"
+        ],
+        "tool_executions": [
+            {
+                "arguments": "{\"labor_cost\":3000,\"parts_cost\":5000}",
+                "tool_name": "estimate_repair_cost",
+                "status": "success",
+                "result": {
+                    "repair_cost": 8000.0
+                }
+            }
+        ],
+        "final_response": "The estimated total repair cost is \u20b98,000."
+    },
+    {
+        "user_query": "Summarize this report: Line 2 was inspected. The pump seal had a leak. The team stopped the pump. Replace the seal tomorrow.",
+        "model_decision": [
+            "generate_summary"
+        ],
+        "tool_executions": [
+            {
+                "arguments": "{\"report_text\":\"Line 2 was inspected. The pump seal had a leak. The team stopped the pump. Replace the seal tomorrow.\"}",
+                "tool_name": "generate_summary",
+                "status": "success",
+                "result": {
+                    "summary": "The pump seal had a leak. The team stopped the pump."
+                }
+            }
+        ],
+        "final_response": "**Summary:** The pump seal had a leak, so the team stopped the pump and plans to replace the seal tomorrow."
+    },
+    {
+        "user_query": "Calculate downtime cost for -3 hours at 1000 per hour",
+        "model_decision": [
+            "calculate_downtime"
+        ],
+        "tool_executions": [
+            {
+                "arguments": "{\"cost_per_hour\":1000,\"hours\":-3}",
+                "tool_name": "calculate_downtime",
+                "status": "error",
+                "error": [
+                    "hours: Input should be greater than or equal to 0"
+                ]
+            }
+        ],
+        "final_response": "I\u2019m sorry, but I can\u2019t calculate a downtime cost with a negative duration. Please provide a non\u2011negative number of hours."
+    },
+    {
+        "user_query": "Calculate my downtime cost for 4 hours",
+        "model_decision": "no_tool",
+        "tool_executions": [],
+        "final_response": "Sure! To calculate your downtime cost, I\u2019ll need the cost per hour of downtime. Could you let me know how much you\u2019re charged per hour?"
+    },
+    {
+        "user_query": "Who invented the telephone?",
+        "model_decision": "no_tool",
+        "tool_executions": [],
+        "final_response": "The telephone was invented by Alexander Graham Bell. He was awarded the first U.S. patent for the telephone on March 7, 1876."
+    }
+]
